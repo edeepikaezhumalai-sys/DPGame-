@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "DPGame",
+    "slug": "DPGame",
+    "owner": "edeepikaezhumalai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/memory.jpg",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "",
+        "foregroundImage": "./assets/memory.jpg",
+        "backgroundImage": "./assets/memory.jpg",
+        "monochromeImage": "./assets/memory.jpg"
+      },
+      "package": "com.deepikaezhumalai.DPGame"
+    },
+    "web": {
+      "favicon": "./assets/memory.jpg"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3ea1c103-c09a-4fb8-8202-3acace785549"
+      }
+    }
+  }
+}
